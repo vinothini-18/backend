@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <style>
+    h2{
+      color:red;
+    }
+  .btn{
+    color: white;
+    background-color: green;
+  }
+    
+  </style>
+
+<h2>Upload Image</h2>
+
+<form action="http://localhost:4000/upload" method="POST" enctype="multipart/form-data">
+  <input type="file" name="image">
+  <br><br>
+  <button class="btn" type="submit">Upload</button>
+</form>
+
+</body>
+</html>
